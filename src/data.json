@@ -1,0 +1,43 @@
+{
+  "company": "Acme Corp",
+  "compliance_summary": [
+    {
+      "training_id": 1,
+      "training_name": "CA Harassment Prevention",
+      "total_assigned": 120,
+      "completed": 85,
+      "in_progress": 20,
+      "overdue": 15
+    },
+    {
+      "training_id": 2,
+      "training_name": "Security Awareness",
+      "total_assigned": 300,
+      "completed": 280,
+      "in_progress": 12,
+      "overdue": 8
+    },
+    {
+      "training_id": 3,
+      "training_name": "Data Privacy Fundamentals",
+      "total_assigned": 300,
+      "completed": 100,
+      "in_progress": 50,
+      "overdue": 150
+    }
+  ],
+  "learners": [
+    { "id": 1, "name": "Alice Johnson", "department": "Engineering", "training_id": 1, "status": "completed", "due_date": "2026-02-15", "completed_date": "2026-02-10" },
+    { "id": 2, "name": "Bob Smith", "department": "Engineering", "training_id": 1, "status": "overdue", "due_date": "2026-01-30", "completed_date": null },
+    { "id": 3, "name": "Carol Davis", "department": "Sales", "training_id": 1, "status": "in_progress", "due_date": "2026-03-01", "completed_date": null },
+    { "id": 4, "name": "Dan Lee", "department": "Sales", "training_id": 2, "status": "completed", "due_date": "2026-02-28", "completed_date": "2026-02-20" },
+    { "id": 5, "name": "Eve Martinez", "department": "Engineering", "training_id": 2, "status": "completed", "due_date": "2026-03-15", "completed_date": "2026-03-01" },
+    { "id": 6, "name": "Frank Wilson", "department": "HR", "training_id": 2, "status": "in_progress", "due_date": "2026-04-01", "completed_date": null },
+    { "id": 7, "name": "Grace Kim", "department": "Engineering", "training_id": 3, "status": "overdue", "due_date": "2026-01-15", "completed_date": null },
+    { "id": 8, "name": "Hank Brown", "department": "HR", "training_id": 3, "status": "overdue", "due_date": "2026-01-20", "completed_date": null },
+    { "id": 9, "name": "Irene Chen", "department": "Sales", "training_id": 3, "status": "completed", "due_date": "2026-02-01", "completed_date": "2026-01-28" },
+    { "id": 10, "name": "Jake Turner", "department": "Engineering", "training_id": 3, "status": "in_progress", "due_date": "2026-03-10", "completed_date": null },
+    { "id": 11, "name": "Karen White", "department": "Sales", "training_id": 1, "status": "completed", "due_date": "2026-02-20", "completed_date": "2026-02-18" },
+    { "id": 12, "name": "Leo Nguyen", "department": "Engineering", "training_id": 1, "status": "overdue", "due_date": "2026-01-25", "completed_date": null }
+  ]
+}
